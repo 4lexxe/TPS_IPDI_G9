@@ -10,7 +10,7 @@ Visor del Grupo 9 para comparar índices de Sentinel‑2 de 2025 y consultar la 
 
 ## Visor
 
-El mapa abre con el NDVI de invierno. El selector permite activar 16 capas de NDVI, SAVI, NDMI y NDBI, distribuidas en cuatro estaciones, además de los radios censales. Al hacer clic en un radio se abre el total de población y el histograma por edad. La leyenda se actualiza según el índice visible.
+El mapa abre con el NDVI de invierno. El selector incluye las 20 capas de NDVI, SAVI, NMDI, NDMI y NBR de las cuatro estaciones, más cuatro capas adicionales de NDBI y los radios censales. Al pasar el cursor por un radio aparece su identificador y población. Al hacer clic se abre el histograma por edad. La leyenda se actualiza según el índice visible.
 
 Los recursos de Leaflet, los PNG y la capa censal están en [`docs/`](../docs/). El fondo Google Satélite y Chart.js se cargan por HTTPS. Para probar el visor con un servidor local, ejecutá este comando desde la raíz.
 
@@ -23,11 +23,11 @@ Abrí `http://localhost:8000/`.
 ## Notebook y archivos GIS
 
 - [`procesamiento/`](procesamiento/) reúne el notebook ejecutado, las dependencias, el shapefile de los radios y los reportes de la ejecución.
-- [`docs/geotiff/`](../docs/geotiff/) incluye 28 GeoTIFF de **NDVI, SAVI, NDMI, NDBI, NBR, LST y SMI**, recortados por los radios. Conservan valores numéricos en EPSG:4326 y usan `-9999` como NoData.
+- [`docs/geotiff/`](../docs/geotiff/) incluye 32 GeoTIFF de **NDVI, SAVI, NMDI, NDMI, NDBI, NBR, LST y SMI**, recortados por los radios. Conservan valores numéricos en EPSG:4326 y usan `-9999` como NoData.
 - Para trabajar en QGIS, abrí [el shapefile](procesamiento/insumos/) y uno de los GeoTIFF de la estación que quieras comparar. Los PNG se usan para la visualización web.
-- LST y SMI son indicadores relativos del notebook. NMDI queda pendiente.
+- LST y SMI son indicadores relativos del notebook.
 
-Para repetir el procesamiento, iniciá Jupyter desde `san-pedro/procesamiento`. El notebook consulta Sentinel‑2 L2A en Earth Search y escribe los resultados debajo de `resultados/`. Las celdas de cálculo escriben 28 GeoTIFF; la última sección del notebook recorta los cuatro NDVI. La carpeta publicada de GeoTIFF incluye el recorte de los siete productos.
+Para repetir el procesamiento, iniciá Jupyter desde `san-pedro/procesamiento`. El notebook consulta Sentinel‑2 L2A en Earth Search y escribe los resultados debajo de `resultados/`. El flujo original escribe 28 GeoTIFF y recorta los cuatro NDVI en su sección de máscara. La celda final ejecuta el cálculo complementario de NMDI, que escribe cuatro GeoTIFF recortados de 2025 con las bandas B8A, B11 y B12 y una máscara de calidad de escena. El [reporte de NMDI](procesamiento/reportes/NMDI_2025.json) registra las escenas, el recuento de observaciones y la [fórmula de Wang y Qu](https://doi.org/10.1029/2007GL031021).
 
 ```sh
 cd san-pedro/procesamiento

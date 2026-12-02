@@ -38,7 +38,7 @@
         <script src="js/labels.js"></script>
         <script src="js/leaflet-control-geocoder.Geocoder.js"></script>
         <script src="data/locsppoblacion_17.js"></script>
-        <script src="data/indices-paletas.js"></script>
+        <script src="data/indices-paletas.js?v=2025-completo"></script>
         <script>
         var map = L.map('map', {
             zoomControl:false, maxZoom:28, minZoom:1
@@ -241,6 +241,9 @@
             // 1. Obtener ID y Total
 			var id = feature.properties['ID'] || 'S/N';
 			var total = parseFloat(feature.properties['TOTAL_EDAD']) || 0;
+			var resumenRadio = document.createElement('span');
+			resumenRadio.textContent = 'Radio ' + id + ' · Población: ' + total.toLocaleString('es-AR');
+			layer.bindTooltip(resumenRadio, {sticky: true, direction: 'top'});
 
 			// 2. Recorrer automáticamente EDAD_0 hasta EDAD_110
 			var etiquetas = [];
@@ -352,7 +355,7 @@
             }
         }
         map.createPane('pane_locsppoblacion_17');
-        map.getPane('pane_locsppoblacion_17').style.zIndex = 417;
+        map.getPane('pane_locsppoblacion_17').style.zIndex = 430;
         map.getPane('pane_locsppoblacion_17').style['mix-blend-mode'] = 'normal';
         var layer_locsppoblacion_17 = new L.geoJson(json_locsppoblacion_17, {
             attribution: '',
@@ -375,8 +378,21 @@
         .className += ' fa fa-search';
         document.getElementsByClassName('leaflet-control-geocoder-icon')[0]
         .title += 'Search for a place';
+        var capasAdicionales = ['NMDI', 'NBR'].flatMap(function(indice, posicion) {
+            return ['VERANO', 'PRIMAVERA', 'OTONO', 'INVIERNO'].map(function(estacion, orden) {
+                var nombre = 'Sentinel2_SanPedro_' + indice + '_' + estacion;
+                var pane = 'pane_' + nombre;
+                map.createPane(pane).style.zIndex = 417 + 4 * posicion + orden;
+                return {
+                    label: nombre,
+                    layer: L.imageOverlay('data/' + nombre + '.png',
+                        img_bounds_Sentinel2_SanPedro_NDVI_INVIERNO_9, {pane: pane, alt: indice + ' ' + estacion})
+                };
+            });
+        });
         var overlaysTree = [
             {label: '<img src="legend/locsppoblacion_17.png?v=rojo" alt="" /> loc-sp-poblacion', layer: layer_locsppoblacion_17},
+            ...capasAdicionales,
             {label: "Sentinel2_SanPedro_SAVI_VERANO", layer: layer_Sentinel2_SanPedro_SAVI_VERANO_16},
             {label: "Sentinel2_SanPedro_SAVI_PRIMAVERA", layer: layer_Sentinel2_SanPedro_SAVI_PRIMAVERA_15},
             {label: "Sentinel2_SanPedro_SAVI_OTONO", layer: layer_Sentinel2_SanPedro_SAVI_OTONO_14},

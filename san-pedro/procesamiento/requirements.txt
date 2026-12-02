@@ -11,3 +11,4 @@ rioxarray
 shapely>=2
 stackstac
 xarray
+pillow
