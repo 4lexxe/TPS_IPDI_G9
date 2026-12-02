@@ -1,0 +1,13 @@
+dask[array]
+geopandas
+jupyterlab
+matplotlib
+numpy
+odc-stac
+pandas
+pystac-client
+rasterio
+rioxarray
+shapely>=2
+stackstac
+xarray

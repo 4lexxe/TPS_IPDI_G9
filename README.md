@@ -13,6 +13,12 @@ Repositorio centralizado con los desarrollos y trabajos prácticos de la asignat
 
 ---
 
+## San Pedro de Jujuy
+
+[GIS y procesamiento satelital](san-pedro/README.md) · [Visor web](https://4lexxe.github.io/TPS_IPDI_G9/) · [Presentación PDF](san-pedro/presentacion/san-pedro-de-jujuy.pdf)
+
+---
+
 ## Estructura del Repositorio
 
 ```text
@@ -51,6 +57,8 @@ TPS_IPDI_G9/
 │   ├── tp5_pdi.py            # Alias de ejecución
 │   └── README.md             # Documentación matemática y manual de usuario
 │
+├── san-pedro/                # Notebook, insumos GIS y presentación
+├── docs/                     # Visor web y GeoTIFF publicados con GitHub Pages
 ├── .gitignore                # Archivos y temporales excluidos
 └── README.md                 # Índice general de los Trabajos Prácticos
 ```

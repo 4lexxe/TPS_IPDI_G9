@@ -1,0 +1,19 @@
+============================================================
+   IMÁGENES DISPONIBLES POR MES — Sentinel-2 Jujuy
+============================================================
+
+  2025-01: 4 imagenes
+  2025-02: 8 imagenes
+  2025-03: 2 imagenes
+  2025-05: 4 imagenes
+  2025-06: 6 imagenes
+  2025-07: 12 imagenes
+  2025-08: 15 imagenes
+  2025-09: 10 imagenes
+  2025-10: 16 imagenes
+  2025-11: 13 imagenes
+  2025-12: 4 imagenes
+
+  Total: 94 escenas en el período.
+
+============================================================
