@@ -5,7 +5,8 @@ Visor del Grupo 9 para comparar índices de Sentinel‑2 de 2025 y consultar la 
 - [Abrir el visor](https://4lexxe.github.io/TPS_IPDI_G9/)
 - [Descargar los GeoTIFF recortados](https://4lexxe.github.io/TPS_IPDI_G9/descargas.html)
 - [Ver el notebook ejecutado](procesamiento/san-pedro-2025.ipynb)
-- [Descargar la presentación en PDF](presentacion/san-pedro-de-jujuy.pdf)
+- [Descargar la presentación numerada en PDF](presentacion/san-pedro-de-jujuy.pdf)
+- [Descargar la presentación numerada en modo oscuro](presentacion/san-pedro-de-jujuy-modo-oscuro.pdf)
 
 ## Visor
 
