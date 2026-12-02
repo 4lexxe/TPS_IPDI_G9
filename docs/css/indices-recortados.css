@@ -61,3 +61,14 @@
     outline: 3px solid #287950;
     outline-offset: 2px;
 }
+
+@media (max-width: 600px) {
+    .raster-downloads {
+        top: auto;
+        right: 10px;
+        bottom: 31px;
+        left: auto;
+        padding: 6px 8px;
+        font-size: 12px;
+    }
+}
