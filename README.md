@@ -59,6 +59,8 @@ TPS_IPDI_G9/
 │
 ├── san-pedro/                # Notebook, insumos GIS y presentación
 ├── docs/                     # Visor web y GeoTIFF publicados con GitHub Pages
+├── TP_FINAL/                 # Trabajo final: segmentación de manzanas con U-Net
+│
 ├── .gitignore                # Archivos y temporales excluidos
 └── README.md                 # Índice general de los Trabajos Prácticos
 ```
@@ -115,6 +117,10 @@ TPS_IPDI_G9/
 - **HUD Dark Studio**: Visor dual responsivo, visualizador matricial del elemento estructurante, encadenamiento secuencial de operaciones y control dinámico de parámetros.
 
 ---
+
+### [TP_FINAL: Segmentación de manzanas urbanas](TP_FINAL/README.md)
+
+U-Net con Sentinel-2 de San Pedro de Jujuy y transferencia espacial a Palpalá. Incluye el notebook de Colab, el informe, la presentación y los resultados.
 
 ## Requisitos e Instalación
 

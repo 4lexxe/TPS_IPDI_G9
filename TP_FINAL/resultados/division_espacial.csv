@@ -1,0 +1,4 @@
+,bloques,tiles,manzana_pct,manzanas_excluidas_evaluacion
+train,23,54,11.0,0
+val,6,6,14.9,70
+test,6,6,14.4,62
