@@ -1,0 +1,26 @@
+{
+  "localidad": "San Pedro",
+  "escena": "CBERS_4A_WPM_20260822_225_144_L4",
+  "crs": "EPSG:32720",
+  "bandas": [
+    "B3",
+    "B2",
+    "B1",
+    "B4",
+    "B0"
+  ],
+  "modelo": "U-Net de Salta v3 · 5 bandas",
+  "cartografia_local": false,
+  "umbral": 0.45,
+  "umbral_centros": 0.65,
+  "area_minima_m2": 1200,
+  "celda_m": 2,
+  "alto_px": 2560,
+  "ancho_px": 3072,
+  "pixeles_validos": 7864320,
+  "propuestas": 1099,
+  "tocan_borde": 11,
+  "area_ha": 889.284,
+  "separacion_m": 60,
+  "revision_adicional": false
+}

@@ -1,0 +1,1 @@
+Abrí Mapa.html sin conexión. Manzanas.gpkg y Regiones.tif corresponden a V3. V3_conservadora.gpkg usa 0,70. Las áreas describen propuestas de la red. No se usaron capas locales de referencia.

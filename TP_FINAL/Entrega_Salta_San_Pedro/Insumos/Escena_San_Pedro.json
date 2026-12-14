@@ -1,0 +1,354 @@
+{
+  "type": "Feature",
+  "id": "CBERS_4A_WPM_20260822_225_144_L4",
+  "collection": "CB4A-WPM-L4-DN-1",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json"
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -64.47304118669425,
+          -25.131576773422434
+        ],
+        [
+          -65.39473189907363,
+          -24.94747566353942
+        ],
+        [
+          -65.3943802875783,
+          -24.945676109215718
+        ],
+        [
+          -65.33805983824722,
+          -24.71354554308406
+        ],
+        [
+          -65.278244224216,
+          -24.466479648793168
+        ],
+        [
+          -65.21980803330594,
+          -24.22411606305134
+        ],
+        [
+          -65.1914246313193,
+          -24.10695101381156
+        ],
+        [
+          -65.19024716554041,
+          -24.107112345641347
+        ],
+        [
+          -65.07872498960067,
+          -24.12968830377842
+        ],
+        [
+          -64.49969313314153,
+          -24.245701986005205
+        ],
+        [
+          -64.27621705007891,
+          -24.290003437441452
+        ],
+        [
+          -64.47272123917637,
+          -25.131363257689706
+        ],
+        [
+          -64.47280317515656,
+          -25.131579139530057
+        ],
+        [
+          -64.47304118669425,
+          -25.131576773422434
+        ]
+      ]
+    ]
+  },
+  "links": [
+    {
+      "href": "https://data.inpe.br/bdc/stac/v1/collections/CB4A-WPM-L4-DN-1/items/CBERS_4A_WPM_20260822_225_144_L4",
+      "rel": "self"
+    },
+    {
+      "href": "https://data.inpe.br/bdc/stac/v1/collections/CB4A-WPM-L4-DN-1",
+      "rel": "parent"
+    },
+    {
+      "href": "https://data.inpe.br/bdc/stac/v1/collections/CB4A-WPM-L4-DN-1",
+      "rel": "collection"
+    },
+    {
+      "href": "https://data.inpe.br/bdc/stac/v1/",
+      "rel": "root"
+    }
+  ],
+  "bbox": [
+    -65.3991882403944,
+    -25.133547495846788,
+    -64.2655848467604,
+    -24.070055030061567
+  ],
+  "assets": {
+    "BAND0": {
+      "href": "https://data.inpe.br/bdc/data/CB4A-WPM-L4-DN/2026_08/CBERS_4A_WPM_RAW_2026_08_22.14_00_03_ETC2/225_144_0/4_BC_UTM_WGS84/CBERS_4A_WPM_20260822_225_144_L4_BAND0.tif",
+      "type": "image/tiff",
+      "roles": [
+        "data"
+      ],
+      "created": "2026-08-23T08:35:41",
+      "updated": "2026-08-23T08:35:41",
+      "bdc:size": 2480106799,
+      "bdc:chunk_size": {
+        "x": 56633,
+        "y": 56633
+      },
+      "bdc:raster_size": {
+        "x": 56633,
+        "y": 58159
+      },
+      "checksum:multihash": "1220937a318c0dd1f2e2454e961a60a383db75b508c00258d0eb546dd52fd7635331",
+      "eo:bands": [
+        {
+          "name": "BAND0",
+          "common_name": "pan",
+          "description": "WPM - BAND0 - pan",
+          "min": 0.0,
+          "max": 1024.0,
+          "nodata": 0.0,
+          "scale": 1.0,
+          "scale_add": null,
+          "data_type": "uint8",
+          "resolution_x": 2,
+          "resolution_y": 2,
+          "center_wavelength": 0.675,
+          "full_width_half_max": 0.45
+        }
+      ]
+    },
+    "BAND1": {
+      "href": "https://data.inpe.br/bdc/data/CB4A-WPM-L4-DN/2026_08/CBERS_4A_WPM_RAW_2026_08_22.14_00_03_ETC2/225_144_0/4_BC_UTM_WGS84/CBERS_4A_WPM_20260822_225_144_L4_BAND1.tif",
+      "type": "image/tiff",
+      "roles": [
+        "data"
+      ],
+      "created": "2026-08-23T08:35:41",
+      "updated": "2026-08-23T08:35:41",
+      "bdc:size": 137561555,
+      "bdc:chunk_size": {
+        "x": 14158,
+        "y": 14158
+      },
+      "bdc:raster_size": {
+        "x": 14158,
+        "y": 14539
+      },
+      "checksum:multihash": "12207ff7c658f088ec31a54b65325b2900ced74bbdba1993e27517ee83dbc6c0a5e9",
+      "eo:bands": [
+        {
+          "name": "BAND1",
+          "common_name": "blue",
+          "description": "WPM - BAND1 - blue",
+          "min": 0.0,
+          "max": 1024.0,
+          "nodata": 0.0,
+          "scale": 1.0,
+          "scale_add": null,
+          "data_type": "uint8",
+          "resolution_x": 8,
+          "resolution_y": 8,
+          "center_wavelength": 0.485,
+          "full_width_half_max": 0.07
+        }
+      ]
+    },
+    "BAND2": {
+      "href": "https://data.inpe.br/bdc/data/CB4A-WPM-L4-DN/2026_08/CBERS_4A_WPM_RAW_2026_08_22.14_00_03_ETC2/225_144_0/4_BC_UTM_WGS84/CBERS_4A_WPM_20260822_225_144_L4_BAND2.tif",
+      "type": "image/tiff",
+      "roles": [
+        "data"
+      ],
+      "created": "2026-08-23T08:35:41",
+      "updated": "2026-08-23T08:35:41",
+      "bdc:size": 144372039,
+      "bdc:chunk_size": {
+        "x": 14158,
+        "y": 14158
+      },
+      "bdc:raster_size": {
+        "x": 14158,
+        "y": 14539
+      },
+      "checksum:multihash": "12207708ecf4fbac7e46bc52855af38f01b7ccfa001d4612977f9bb055693ffb2609",
+      "eo:bands": [
+        {
+          "name": "BAND2",
+          "common_name": "green",
+          "description": "WPM - BAND2 - green",
+          "min": 0.0,
+          "max": 1024.0,
+          "nodata": 0.0,
+          "scale": 1.0,
+          "scale_add": null,
+          "data_type": "uint8",
+          "resolution_x": 8,
+          "resolution_y": 8,
+          "center_wavelength": 0.555,
+          "full_width_half_max": 0.07
+        }
+      ]
+    },
+    "BAND3": {
+      "href": "https://data.inpe.br/bdc/data/CB4A-WPM-L4-DN/2026_08/CBERS_4A_WPM_RAW_2026_08_22.14_00_03_ETC2/225_144_0/4_BC_UTM_WGS84/CBERS_4A_WPM_20260822_225_144_L4_BAND3.tif",
+      "type": "image/tiff",
+      "roles": [
+        "data"
+      ],
+      "created": "2026-08-23T08:35:41",
+      "updated": "2026-08-23T08:35:41",
+      "bdc:size": 155951359,
+      "bdc:chunk_size": {
+        "x": 14158,
+        "y": 14158
+      },
+      "bdc:raster_size": {
+        "x": 14158,
+        "y": 14539
+      },
+      "checksum:multihash": "122007bbc17ad703a62b0648f82fc2ed6cff0b8793483f7e1695976391334b36df03",
+      "eo:bands": [
+        {
+          "name": "BAND3",
+          "common_name": "red",
+          "description": "WPM - BAND3 - red",
+          "min": 0.0,
+          "max": 1024.0,
+          "nodata": 0.0,
+          "scale": 1.0,
+          "scale_add": null,
+          "data_type": "uint8",
+          "resolution_x": 8,
+          "resolution_y": 8,
+          "center_wavelength": 0.66,
+          "full_width_half_max": 0.06
+        }
+      ]
+    },
+    "BAND4": {
+      "href": "https://data.inpe.br/bdc/data/CB4A-WPM-L4-DN/2026_08/CBERS_4A_WPM_RAW_2026_08_22.14_00_03_ETC2/225_144_0/4_BC_UTM_WGS84/CBERS_4A_WPM_20260822_225_144_L4_BAND4.tif",
+      "type": "image/tiff",
+      "roles": [
+        "data"
+      ],
+      "created": "2026-08-23T08:35:41",
+      "updated": "2026-08-23T08:35:41",
+      "bdc:size": 180724775,
+      "bdc:chunk_size": {
+        "x": 14158,
+        "y": 14158
+      },
+      "bdc:raster_size": {
+        "x": 14158,
+        "y": 14539
+      },
+      "checksum:multihash": "1220dd5fcf6d6342ad712607c8a78e9e100aeb5a16670efc1da9efc151e9ccbe0ce0",
+      "eo:bands": [
+        {
+          "name": "BAND4",
+          "common_name": "nir",
+          "description": "WPM - BAND4 - nir",
+          "min": 0.0,
+          "max": 1024.0,
+          "nodata": 0.0,
+          "scale": 1.0,
+          "scale_add": null,
+          "data_type": "uint8",
+          "resolution_x": 8,
+          "resolution_y": 8,
+          "center_wavelength": 0.83,
+          "full_width_half_max": 0.12
+        }
+      ]
+    },
+    "BAND0_xml": {
+      "href": "https://data.inpe.br/bdc/data/CB4A-WPM-L4-DN/2026_08/CBERS_4A_WPM_RAW_2026_08_22.14_00_03_ETC2/225_144_0/4_BC_UTM_WGS84/CBERS_4A_WPM_20260822_225_144_L4_BAND0.xml",
+      "type": "application/xml",
+      "roles": [
+        "data"
+      ],
+      "created": "2026-08-23T08:35:41",
+      "updated": "2026-08-23T08:35:41",
+      "bdc:size": 19783,
+      "checksum:multihash": "12200878a3ef82e2d4d874295d76e5c45aa84c5b636f2b4619e573e3de12f674c023"
+    },
+    "BAND1_xml": {
+      "href": "https://data.inpe.br/bdc/data/CB4A-WPM-L4-DN/2026_08/CBERS_4A_WPM_RAW_2026_08_22.14_00_03_ETC2/225_144_0/4_BC_UTM_WGS84/CBERS_4A_WPM_20260822_225_144_L4_BAND1.xml",
+      "type": "application/xml",
+      "roles": [
+        "data"
+      ],
+      "created": "2026-08-23T08:35:41",
+      "updated": "2026-08-23T08:35:41",
+      "bdc:size": 19776,
+      "checksum:multihash": "1220f2d2ba5eb41e41a359129974edc8c372a7f8b38570a0ac931bae9710bceb798e"
+    },
+    "BAND2_xml": {
+      "href": "https://data.inpe.br/bdc/data/CB4A-WPM-L4-DN/2026_08/CBERS_4A_WPM_RAW_2026_08_22.14_00_03_ETC2/225_144_0/4_BC_UTM_WGS84/CBERS_4A_WPM_20260822_225_144_L4_BAND2.xml",
+      "type": "application/xml",
+      "roles": [
+        "data"
+      ],
+      "created": "2026-08-23T08:35:41",
+      "updated": "2026-08-23T08:35:41",
+      "bdc:size": 19776,
+      "checksum:multihash": "12206d576f4c8e181bcc6fb114837014842d0bc017f77db53ee88e8637568ff1eca3"
+    },
+    "BAND3_xml": {
+      "href": "https://data.inpe.br/bdc/data/CB4A-WPM-L4-DN/2026_08/CBERS_4A_WPM_RAW_2026_08_22.14_00_03_ETC2/225_144_0/4_BC_UTM_WGS84/CBERS_4A_WPM_20260822_225_144_L4_BAND3.xml",
+      "type": "application/xml",
+      "roles": [
+        "data"
+      ],
+      "created": "2026-08-23T08:35:41",
+      "updated": "2026-08-23T08:35:41",
+      "bdc:size": 19776,
+      "checksum:multihash": "1220bca03f4acbae406b018dcf3bb60404e343b76fd691478c67204b718d557d6cb4"
+    },
+    "BAND4_xml": {
+      "href": "https://data.inpe.br/bdc/data/CB4A-WPM-L4-DN/2026_08/CBERS_4A_WPM_RAW_2026_08_22.14_00_03_ETC2/225_144_0/4_BC_UTM_WGS84/CBERS_4A_WPM_20260822_225_144_L4_BAND4.xml",
+      "type": "application/xml",
+      "roles": [
+        "data"
+      ],
+      "created": "2026-08-23T08:35:41",
+      "updated": "2026-08-23T08:35:41",
+      "bdc:size": 19775,
+      "checksum:multihash": "12208565c6b166a0863fa246c6acfabf386886288c594a96c5ff9476789d64edc798"
+    },
+    "thumbnail": {
+      "href": "https://data.inpe.br/bdc/data/CB4A-WPM-L4-DN/2026_08/CBERS_4A_WPM_RAW_2026_08_22.14_00_03_ETC2/225_144_0/4_BC_UTM_WGS84/CBERS_4A_WPM_20260822_225_144.png",
+      "type": "image/png",
+      "roles": [
+        "thumbnail"
+      ],
+      "created": "2026-08-23T08:35:41",
+      "updated": "2026-08-23T08:35:41",
+      "bdc:size": 110276,
+      "checksum:multihash": "1220a53c2d34b2e3777f619ab09ac0bbb0e61e8c4b77a0d4bd7673e1a2a19db12d98"
+    }
+  },
+  "properties": {
+    "datetime": "2026-08-22T14:09:18.000000Z",
+    "start_datetime": "2026-08-22T14:09:18.000000Z",
+    "end_datetime": "2026-08-22T14:09:18.000000Z",
+    "created": "2026-08-23T08:35:41.245510Z",
+    "updated": "2026-08-23T08:35:41.245035Z",
+    "row": "144",
+    "path": "225",
+    "eo:cloud_cover": null
+  }
+}

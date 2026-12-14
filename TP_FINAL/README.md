@@ -1,5 +1,13 @@
 # Trabajo final de IPDI
 
+## Entrega actualizada
+
+La versión final del grupo entrena en Salta y transfiere a San Pedro de Jujuy. El código, los insumos, el informe, la presentación y los complementos están en [Entrega_Salta_San_Pedro](Entrega_Salta_San_Pedro/LEEME.md).
+
+Para comparar en QGIS, descargá [Manzanas.gpkg](Entrega_Salta_San_Pedro/Resultados/San_Pedro/Manzanas.gpkg) junto con [Pancromatica.tif](Entrega_Salta_San_Pedro/Resultados/San_Pedro/Pancromatica.tif). Las geometrías son propuestas pendientes de validación local.
+
+La sección siguiente documenta la versión anterior de San Pedro y Palpalá.
+
 **Tema 1, Grupo 9. Segmentación de manzanas urbanas con U-Net y transferencia espacial**
 
 Alex Gabriel Calatayud y Santiago Balceda
